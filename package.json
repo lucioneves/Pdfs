@@ -1,0 +1,14 @@
+{
+  "name": "unificador-de-pdfs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicacao web local para unir arquivos PDF no navegador",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pdf-lib": "^1.17.1"
+  }
+}

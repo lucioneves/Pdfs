@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Unificador de PDFs</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script defer src="/vendor/pdf-lib.min.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Unificador de PDFs, início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M7 3.75h7l4 4v12.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M14 4v4h4M8.5 13h7M8.5 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Unificador<span class="brand-light">PDF</span></span>
+      </a>
+      <div class="privacy-note">
+        <span class="privacy-dot" aria-hidden="true"></span>
+        Seus arquivos não saem do seu dispositivo
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span aria-hidden="true">✦</span> ORGANIZE EM SEGUNDOS</div>
+        <h1 id="page-title">Seus PDFs,<br><span>em um só arquivo.</span></h1>
+        <p>Adicione os documentos, organize na ordem desejada e baixe o PDF unificado.</p>
+      </section>
+
+      <section class="workspace" aria-label="Unificação de documentos PDF">
+        <div class="section-heading">
+          <span class="step-number">1</span>
+          <div>
+            <h2>Adicione seus documentos</h2>
+            <p>Escolha dois ou mais arquivos PDF para começar.</p>
+          </div>
+        </div>
+
+        <label class="dropzone" id="dropzone" for="file-input">
+          <span class="upload-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v4A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="drop-title">Arraste seus PDFs para cá</span>
+          <span class="drop-subtitle">ou <span class="browse-link">selecione os arquivos</span> no computador</span>
+          <span class="file-hint">Somente arquivos PDF</span>
+          <input id="file-input" type="file" accept=".pdf,application/pdf" multiple>
+        </label>
+
+        <div class="file-section" id="file-section" hidden>
+          <div class="list-heading">
+            <div>
+              <h2>Documentos selecionados</h2>
+              <p id="file-count" aria-live="polite"></p>
+            </div>
+            <button class="text-button" id="clear-button" type="button">Remover todos</button>
+          </div>
+          <ol class="file-list" id="file-list" aria-label="Lista de PDFs na ordem de unificação"></ol>
+        </div>
+
+        <div class="form-message" id="form-message" role="status" aria-live="polite" hidden></div>
+
+        <div class="action-row">
+          <div class="order-hint">
+            <span class="hint-icon" aria-hidden="true">↕</span>
+            A ordem da lista será mantida no PDF final.
+          </div>
+          <button class="merge-button" id="merge-button" type="button" disabled>
+            <span>Unificar PDFs</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="security-footer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3.5 19 6v5.5c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6l7-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Processamento privado: seus documentos são combinados no navegador e não são enviados ao servidor.</span>
+        </div>
+      </section>
+      <footer class="page-footer">Feito para facilitar seu dia a dia.</footer>
+    </main>
+  </body>
+</html>
