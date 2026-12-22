@@ -1,4 +1,4 @@
-# Unificador de PDFs
+# Pdfs: Unificador de PDFs
 
 Aplicação web para selecionar, reordenar e unir dois ou mais arquivos PDF em um único documento.
 
